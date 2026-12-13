@@ -1,6 +1,6 @@
 ---
 title: Tutorial Overview - Learn Android Dev
-date: 12-13-2026
+date: 2026-12-13
 author: David Taylor
 image: images/blog/article.png
 summary: Explaining what this tutorial will be building

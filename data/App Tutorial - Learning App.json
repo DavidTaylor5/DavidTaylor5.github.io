@@ -1,0 +1,16 @@
+{
+  "posts": [
+    {
+      "id": "tutorial-overview",
+      "title": "\\#1 Tutorial Overview - Learn Android Dev",
+      "date": "12-13-2026",
+      "author": "David Taylor",
+      "image": "https://davidtaylor5.github.io/images/blog/article.png",
+      "summary": "Explaining what this tutorial will be building",
+      "tags": [
+        "tutorial overview"
+      ],
+      "body": "## Introduction\n\nHello my friend! If you are reading this, it means you probably want to learn or refine your skills in Android development. You are in good company, as I also appreciate the fine art of Android app development. \nI'm hoping that by creating this tutorial I can help others on their app development journey. \n\nThe main goal of this tutorial is to show how an app can be created from scratch. Even in the era of AI development, it does make sense to know the fundamentals of writing android code. \n\n## What app is going to be made?\nThe tutorial itself will be an app which will help people learn the basics of Android development, whether for their own app making or for passing interviews. \nTo serve this purpose, I will walk you through an android app which provides a user three different functionalities. \n1) User can read different topics about Android, making learning habitual. \n2) User can create notecards, I found that notecards are vital for memorizing concepts and being able to explain them during interviews. Repitition creates learning.\n3) User can take Quizzes based on the notecards, given a quiz, user can write down the answer and if the keywords are answered it is correct. \n\n## Android App Development Overview\n\nAndroid is the operating system used by a majority of people around the world for their mobile devices. Because of that, development of android apps is heavily tied to Google and their platform and their apis (application programming interfaces). \nGoogle provides the basic libraries and structure for Android development and their documentation is verify readable and helpful. https://developer.android.com/develop\n\nThe main programming language for Android apps is Kotlin, the legacy language for Android is Java. \nThis tutorial will teach some advanced Kotlin code, but it's probably best to become proficient in Kotlin before starting this tutorial. \n\nThe main IDE for writing that code is Android Studio.\n\n```kotlin\nNOTE: Android Studio tips and tricks is coming soon!\n```\n\n## Kotlin Example\n\n```kotlin\nfun helloWorld(name: String) {\n    Timber.d(\"Hello $name!\") // Timber is a recommended logging library for Android Dev!\n}\n```"
+    }
+  ]
+}

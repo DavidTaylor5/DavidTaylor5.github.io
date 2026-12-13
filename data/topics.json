@@ -1,5 +1,10 @@
 [
   {
+    "id": "App Tutorial - Learning App",
+    "title": "App Tutorial   Learning App",
+    "file": "App Tutorial - Learning App.json"
+  },
+  {
     "id": "architecture",
     "title": "Architecture",
     "file": "architecture.json"
